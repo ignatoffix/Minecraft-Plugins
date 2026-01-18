@@ -1,0 +1,6 @@
+name: VanillaSurvivalAid
+main: com.example.vanillasurvival.VanillaSurvivalAidPlugin
+version: 1.0.0
+api-version: "1.20"
+author: OpenAI
+description: Subtle survival aids for wayfinding and campfire comfort.

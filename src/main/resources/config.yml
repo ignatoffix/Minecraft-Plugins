@@ -1,0 +1,16 @@
+compass_actionbar:
+  enabled: true
+  show_biome: true
+  update_ticks: 20
+
+clock_actionbar:
+  enabled: true
+  update_ticks: 20
+
+campfire_comfort:
+  enabled: true
+  radius: 5
+  interval_ticks: 100
+  saturation_gain: 0.5
+  require_night_or_storm: true
+  require_not_sprinting: true
